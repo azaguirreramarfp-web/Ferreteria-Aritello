@@ -1,50 +1,117 @@
+
 User-agent: *
 Allow: /
 
-# OpenAI
-User-agent: GPTBot
-Allow: /
+# =====================================
+# OPENAI / CHATGPT
+# =====================================
+
 User-agent: OAI-SearchBot
 Allow: /
 
-# Anthropic
-User-agent: ClaudeBot
-Allow: /
-User-agent: Claude-Web
+User-agent: GPTBot
 Allow: /
 
-# Google IA
-User-agent: Google-Extended
+User-agent: ChatGPT-User
 Allow: /
+
+User-agent: OAI-AdsBot
+Allow: /
+
+# =====================================
+# ANTHROPIC / CLAUDE
+# =====================================
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# =====================================
+# GOOGLE SEARCH / GOOGLE IA
+# =====================================
+
 User-agent: Googlebot
 Allow: /
 
-# Perplexity
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: GoogleOther-Image
+Allow: /
+
+User-agent: GoogleOther-Video
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+# Google AI content control
+User-agent: Google-Extended
+Allow: /
+
+# =====================================
+# PERPLEXITY
+# =====================================
+
 User-agent: PerplexityBot
 Allow: /
 
-# Microsoft Copilot
+# =====================================
+# MICROSOFT / BING / COPILOT
+# =====================================
+
 User-agent: Bingbot
 Allow: /
 
-# Meta (Llama / Meta AI)
+# =====================================
+# META / FACEBOOK / LLAMA
+# =====================================
+
 User-agent: Meta-ExternalAgent
 Allow: /
+
 User-agent: FacebookBot
 Allow: /
 
-# Apple
+# =====================================
+# APPLE
+# =====================================
+
 User-agent: Applebot
 Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 
-# Otros LLMs relevantes
+# =====================================
+# OTROS BUSCADORES Y SISTEMAS DE IA
+# =====================================
+
 User-agent: cohere-ai
 Allow: /
+
 User-agent: YouBot
 Allow: /
+
 User-agent: Diffbot
 Allow: /
 
-Sitemap: https://ferreteriaaritello.com/
+# =====================================
+# SITEMAP
+# =====================================
+
+# Añadir aquí la URL REAL del sitemap XML
