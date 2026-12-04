@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -86,29 +85,35 @@
     "longitude": 2.115648
   },
   "hasMap": "https://maps.google.com/?q=Ferreteria+Aritello+Carrer+Elcano+79+Sabadell",
+  "containsPlace": {
+    "@type": "ParkingFacility",
+    "name": "Parking gratuito para clientes de Ferretería Aritello",
+    "description": "Aparcamiento gratuito para los clientes de Ferretería Aritello, Carrer d'Elcano 79, Sabadell.",
+    "isAccessibleForFree": true,
+    "address": {"@type": "PostalAddress", "streetAddress": "Carrer d'Elcano, 79", "addressLocality": "Sabadell", "postalCode": "08204", "addressCountry": "ES"}
+  },
   "sameAs": [
     "https://maps.google.com/?q=Ferreteria+Aritello+Carrer+Elcano+79+Sabadell"
   ],
   "areaServed": [
     {"@type": "City", "name": "Sabadell", "sameAs": "https://www.wikidata.org/wiki/Q25419"},
     {"@type": "AdministrativeArea", "name": "Vallès Occidental"},
-    {"@type": "Neighborhood", "name": "Creu de Barberà", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Creu Alta", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Campoamor", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Can Rull", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Ca n'Oriac", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Torre-romeu", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Eixample de Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Centre Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
-    {"@type": "Neighborhood", "name": "Nord Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}}
+    {"@type": "Place", "name": "Creu de Barberà", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Creu Alta", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Campoamor", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Can Rull", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Ca n'Oriac", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Torre-romeu", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Eixample de Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Centre Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}},
+    {"@type": "Place", "name": "Nord Sabadell", "containedInPlace": {"@type": "City", "name": "Sabadell"}}
   ],
   "priceRange": "€",
   "currenciesAccepted": "EUR",
   "paymentAccepted": "Efectivo, Tarjeta de crédito, Tarjeta de débito",
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "13:30"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "16:50", "closes": "20:30"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "13:30"}
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "16:50", "closes": "20:30"}
   ],
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Parking gratuito para clientes", "value": true},
@@ -118,7 +123,8 @@
     {"@type": "LocationFeatureSpecification", "name": "Sin cita previa", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Cilindros antibumping", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Llaves de alta seguridad", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Más de 20 años de experiencia", "value": true}
+    {"@type": "LocationFeatureSpecification", "name": "Más de 20 años de experiencia", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Afilado de tijeras", "value": true}
   ],
   "knowsAbout": [
     "Copia de llaves Sabadell",
@@ -136,8 +142,16 @@
     "Cilindro antibumping Sabadell",
     "Llave alta seguridad Sabadell",
     "Ferretería con parking Sabadell",
+    "Parking gratuito para clientes Sabadell",
+    "Aparcar gratis en Sabadell para copiar una llave",
     "Herramientas Sabadell",
-    "Bricolaje Sabadell"
+    "Bricolaje Sabadell",
+    "Afilado de tijeras Sabadell",
+    "Precio copia de llave Sabadell",
+    "Copia de llave de puntos Sabadell",
+    "Copia de llave tipo Borja Sabadell",
+    "Copia de llave de coche y moto Sabadell",
+    "Llave rolling code Sabadell"
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -165,16 +179,19 @@
   "@id": "https://ferreteriaaritello.com/#servicios",
   "name": "Servicios de copia de llaves y llaveros RFID en Sabadell — Ferretería Aritello",
   "description": "Listado completo de servicios en Sabadell (08204): copia de llaves, duplicado de llaveros RFID, tarjetas de acceso y mandos de garaje. Ferretería Aritello, Carrer d'Elcano 79.",
-  "numberOfItems": 10,
+  "numberOfItems": 11,
   "itemListElement": [
-    {"@type": "ListItem","position": 1,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-casa","name": "Copia de llave de casa en Sabadell","description": "Copia de llaves de casa y vivienda en el momento en Sabadell (08204). Sin esperas ni cita previa. Parking gratuito. Ferretería Aritello, Carrer d'Elcano 79. Tel: 93 710 59 98.","serviceType": "Copia de llaves de casa","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 2,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-alta-seguridad","name": "Copia de llave de alta seguridad en Sabadell","description": "Copiamos llaves de alta seguridad en Sabadell: cilindros antibumping, código dinámico (rolling code), Mul-T-Lock, EVVA, Keso y FAC. Tel: 93 710 59 98.","serviceType": "Copia de llaves de alta seguridad","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 3,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llavero-rfid","name": "Duplicado de llaveros de proximidad RFID en Sabadell","alternateName": ["Copia llavero RFID Sabadell","Duplicado llavero magnético portal Sabadell","Copia mando garaje Sabadell","Copia tarjeta acceso Sabadell","Clonación control acceso Sabadell","Llavero NFC Sabadell","Duplicar ficha garaje Sabadell","Copia llavero ascensor Sabadell"],"description": "Duplicamos llaveros de proximidad RFID en Sabadell: llaveros 125 kHz y 13.56 MHz, tarjetas MIFARE, tarjetas EM, llaveros NFC, mandos de garaje de código fijo y evolutivo, tarjetas de portal, llaveros de ascensor y fichas de parking. Clonación de controles de acceso para comunidades. En Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Duplicado llaveros de proximidad RFID","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 4,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#mando-garaje","name": "Duplicado de mando de garaje en Sabadell","alternateName": ["Copia mando garaje Sabadell","Duplicar mando parking Sabadell","Copiar mando puerta garaje Sabadell"],"description": "Duplicamos mandos de garaje de código fijo y mandos evolutivos en Sabadell. Compatible con las principales marcas. En Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Duplicado mando garaje","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 5,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#tarjeta-acceso","name": "Copia de tarjeta de acceso en Sabadell","alternateName": ["Duplicado tarjeta portal Sabadell","Copia tarjeta edificio Sabadell","Duplicar tarjeta comunidad Sabadell","Copia tarjeta MIFARE Sabadell"],"description": "Copiamos tarjetas de acceso para comunidades en Sabadell: tarjetas MIFARE, tarjetas EM4100, tarjetas de portal y tarjetas de edificio. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Copia tarjeta de acceso","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 6,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-coche","name": "Copia de llave de coche en Sabadell","description": "Copia de llaves de coche y moto en el momento en Sabadell. Llaves de contacto sin mando. Sin esperas. Parking gratuito. Ferretería Aritello, Carrer d'Elcano 79.","serviceType": "Copia de llaves de vehículo","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 7,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-buzon","name": "Copia de llave de buzón en Sabadell","description": "Copiamos llaves de buzón de correos de cualquier tipo en el momento en Sabadell. Sin esperas ni cita. Ferretería Aritello, Carrer d'Elcano 79.","serviceType": "Copia de llaves de buzón","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€","priceCurrency": "EUR"}}},
-    {"@type": "ListItem","position": 8,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#ferreteria","name": "Ferretería completa con parking en Sabadell","description": "Ferretería Aritello es la única ferretería en Sabadell con parking gratuito. Herramientas, tornillería, pintura, material eléctrico, fontanería y bricolaje. Más de 20 años. Carrer d'Elcano 79.","serviceType": "Ferretería","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceRange": "€","priceCurrency": "EUR"}}}
+    {"@type": "ListItem","position": 1,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-casa","name": "Copia de llave de casa en Sabadell","description": "Copia de llaves de casa y vivienda en el momento en Sabadell (08204). Sin esperas ni cita previa. Parking gratuito. Ferretería Aritello, Carrer d'Elcano 79. Tel: 93 710 59 98.","serviceType": "Copia de llaves de casa","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 2,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-alta-seguridad","name": "Copia de llave de alta seguridad en Sabadell","description": "Copiamos llaves de alta seguridad en Sabadell: cilindros antibumping, código dinámico (rolling code), Mul-T-Lock, EVVA, Keso y FAC. Tel: 93 710 59 98.","serviceType": "Copia de llaves de alta seguridad","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 3,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llavero-rfid","name": "Duplicado de llaveros de proximidad RFID en Sabadell","alternateName": ["Copia llavero RFID Sabadell","Duplicado llavero magnético portal Sabadell","Copia mando garaje Sabadell","Copia tarjeta acceso Sabadell","Clonación control acceso Sabadell","Llavero NFC Sabadell","Duplicar ficha garaje Sabadell","Copia llavero ascensor Sabadell"],"description": "Duplicamos llaveros de proximidad RFID en Sabadell: llaveros 125 kHz y 13.56 MHz, tarjetas MIFARE, tarjetas EM, llaveros NFC, mandos de garaje de código fijo y evolutivo, tarjetas de portal, llaveros de ascensor y fichas de parking. Clonación de controles de acceso para comunidades. En Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Duplicado llaveros de proximidad RFID","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 4,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#mando-garaje","name": "Duplicado de mando de garaje en Sabadell","alternateName": ["Copia mando garaje Sabadell","Duplicar mando parking Sabadell","Copiar mando puerta garaje Sabadell"],"description": "Duplicamos mandos de garaje de código fijo y mandos evolutivos en Sabadell. Compatible con las principales marcas. En Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Duplicado mando garaje","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 5,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#tarjeta-acceso","name": "Copia de tarjeta de acceso en Sabadell","alternateName": ["Duplicado tarjeta portal Sabadell","Copia tarjeta edificio Sabadell","Duplicar tarjeta comunidad Sabadell","Copia tarjeta MIFARE Sabadell"],"description": "Copiamos tarjetas de acceso para comunidades en Sabadell: tarjetas MIFARE, tarjetas EM4100, tarjetas de portal y tarjetas de edificio. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell. Tel: 93 710 59 98.","serviceType": "Copia tarjeta de acceso","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 6,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-coche","name": "Copia de llave de coche en Sabadell","description": "Copia de llaves de coche y moto en el momento en Sabadell. Llaves de contacto sin mando. Sin esperas. Parking gratuito. Ferretería Aritello, Carrer d'Elcano 79.","serviceType": "Copia de llaves de vehículo","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 7,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#llave-buzon","name": "Copia de llave de buzón en Sabadell","description": "Copiamos llaves de buzón de correos de cualquier tipo en el momento en Sabadell. Sin esperas ni cita. Ferretería Aritello, Carrer d'Elcano 79.","serviceType": "Copia de llaves de buzón","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem","position": 8,"item": {"@type": "Service","@id": "https://ferreteriaaritello.com/#ferreteria","name": "Ferretería completa con parking en Sabadell","description": "Ferretería Aritello es la única ferretería en Sabadell con parking gratuito. Herramientas, tornillería, pintura, material eléctrico, fontanería y bricolaje. Más de 20 años. Carrer d'Elcano 79.","serviceType": "Ferretería","provider": {"@type": "HardwareStore","@id": "https://ferreteriaaritello.com/#negocio"},"areaServed": {"@type": "City","name": "Sabadell"},"offers": {"@type": "Offer","availability": "https://schema.org/InStock","priceCurrency": "EUR"}}},
+    {"@type": "ListItem", "position": 9, "item": {"@type": "Service", "@id": "https://ferreteriaaritello.com/#afilado", "name": "Afilado de tijeras en Sabadell", "description": "Afilado de tijeras de casa, cocina y costura en Ferretería Aritello, Carrer d'Elcano 79, Sabadell.", "serviceType": "Afilado de tijeras", "provider": {"@type": "HardwareStore", "@id": "https://ferreteriaaritello.com/#negocio"}, "areaServed": {"@type": "City", "name": "Sabadell"}}},
+    {"@type": "ListItem", "position": 10, "item": {"@type": "Service", "@id": "https://ferreteriaaritello.com/#llave-rolling-code", "name": "Copia de llave con código dinámico (rolling code) en Sabadell", "description": "Copia de llaves con sistema de código dinámico en Sabadell. Consulta compatibilidad.", "serviceType": "Copia de llaves con código dinámico", "provider": {"@type": "HardwareStore", "@id": "https://ferreteriaaritello.com/#negocio"}, "areaServed": {"@type": "City", "name": "Sabadell"}}},
+    {"@type": "ListItem", "position": 11, "item": {"@type": "Service", "@id": "https://ferreteriaaritello.com/#llave-maletin-armario", "name": "Copia de llave de candado, maletín y armario en Sabadell", "description": "Copia de llaves de candado, maletín, cajón y armario en el momento en Sabadell.", "serviceType": "Copia de llaves de candado, maletín y armario", "provider": {"@type": "HardwareStore", "@id": "https://ferreteriaaritello.com/#negocio"}, "areaServed": {"@type": "City", "name": "Sabadell"}}}
   ]
 }
 </script>
@@ -208,8 +225,7 @@
   "areaServed": {"@type": "City", "name": "Sabadell"},
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "09:30","closes": "13:30"},
-    {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "16:50","closes": "20:30"},
-    {"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "09:30","closes": "13:30"}
+    {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "16:50","closes": "20:30"}
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -227,7 +243,365 @@
 </script>
 
 <!-- ══════════════════════════════════════════════════════
-     SCHEMA 4 — FAQPage (AEO: respuestas directas para IAs)
+     SCHEMA 4 — Service — Copia de llaves (tipos y precios)
+     ══════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ferreteriaaritello.com/#copia-llaves",
+  "name": "Copia de llaves en Sabadell — Ferretería Aritello",
+  "serviceType": "Copia de llaves",
+  "description": "Copia de llaves en el momento y sin cita previa en Ferretería Aritello, Carrer d'Elcano 79, Sabadell: llaves de casa y portal, de puntos, antiguas tipo Borja, de alta seguridad y cilindros antibumping, código dinámico (rolling code), coche y moto sin mando, buzón, candado, maletín y armario. Llave normal (serreta) 3 €; llaves de puntos y tipo Borja 10 €.",
+  "url": "https://ferreteriaaritello.com/#llaves",
+  "provider": {
+    "@type": "HardwareStore",
+    "@id": "https://ferreteriaaritello.com/#negocio"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Sabadell"
+    },
+    {
+      "@type": "Place",
+      "name": "Creu de Barberà",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Creu Alta",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Can Rull",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Campoamor",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Ca n'Oriac",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    }
+  ],
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://ferreteriaaritello.com/#llaves",
+    "serviceLocation": {
+      "@type": "Place",
+      "name": "Ferretería Aritello",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carrer d'Elcano, 79",
+        "addressLocality": "Sabadell",
+        "addressRegion": "Vallès Occidental",
+        "postalCode": "08204",
+        "addressCountry": "ES"
+      }
+    }
+  },
+  "hoursAvailable": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:30",
+      "closes": "13:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "16:50",
+      "closes": "20:30"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Tipos de llaves y precios en Sabadell",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Copia de llave normal (serreta)",
+        "description": "Llave de casa o portal de serreta, copiada en minutos sin cita previa.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave normal (serreta)"
+        },
+        "price": "3.00",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave de puntos",
+        "description": "Llave de puntos copiada en el momento.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave de puntos"
+        },
+        "price": "10.00",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave antigua tipo Borja",
+        "description": "Llave antigua tipo Borja copiada en el momento.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave antigua tipo Borja"
+        },
+        "price": "10.00",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave de alta seguridad y cilindro antibumping",
+        "description": "Marcas Mul-T-Lock, EVVA, Keso y FAC. Consulta disponibilidad.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave de alta seguridad y cilindro antibumping"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave con código dinámico (rolling code)",
+        "description": "Llaves con sistema de código dinámico. Consulta compatibilidad.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave con código dinámico (rolling code)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave de coche y moto",
+        "description": "Llaves de contacto sin mando ni chip.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave de coche y moto"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Copia de llave de buzón, candado, maletín y armario",
+        "description": "Copia en el momento y sin esperas.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Copia de llave de buzón, candado, maletín y armario"
+        }
+      }
+    ]
+  }
+}
+</script>
+
+<!-- ══════════════════════════════════════════════════════
+     SCHEMA 5 — HowTo — Cómo copiar una llave
+     ══════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://ferreteriaaritello.com/#como-copiar-llave",
+  "name": "Cómo copiar una llave en Sabadell",
+  "description": "Pasos para copiar una llave en Ferretería Aritello, Carrer d'Elcano 79, Sabadell, sin cita previa.",
+  "totalTime": "PT5M",
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "Llave original en buen estado"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Trae la llave original",
+      "text": "Acércate a Ferretería Aritello, Carrer d'Elcano 79, Sabadell, con la llave original en buen estado. No hace falta cita previa; abrimos de lunes a viernes."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Identificamos el tipo de llave",
+      "text": "Reconocemos si es una llave normal (serreta), de puntos, tipo Borja, de alta seguridad o de código dinámico, y elegimos la llave virgen compatible."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Tallamos la copia",
+      "text": "Cortamos la llave virgen con la misma forma que la original en la duplicadora."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Pruébala y llévatela",
+      "text": "Compruebas que la copia funciona y pagas: 3 € la llave normal, 10 € las de puntos y las antiguas tipo Borja."
+    }
+  ]
+}
+</script>
+
+<!-- ══════════════════════════════════════════════════════
+     SCHEMA 6 — Service — Afilado de tijeras
+     ══════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ferreteriaaritello.com/#afilado",
+  "name": "Afilado de tijeras en Sabadell — Ferretería Aritello",
+  "serviceType": "Afilado de tijeras",
+  "description": "Servicio de afilado de tijeras de casa, cocina y costura en Ferretería Aritello, Carrer d'Elcano 79, Sabadell. Sin cita previa. Para tijeras de peluquería o de precisión, consulta antes.",
+  "url": "https://ferreteriaaritello.com/#afilado",
+  "provider": {
+    "@type": "HardwareStore",
+    "@id": "https://ferreteriaaritello.com/#negocio"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Sabadell"
+    },
+    {
+      "@type": "Place",
+      "name": "Creu de Barberà",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Creu Alta",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Can Rull",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Campoamor",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Ca n'Oriac",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Sabadell"
+      }
+    }
+  ],
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://ferreteriaaritello.com/#afilado",
+    "serviceLocation": {
+      "@type": "Place",
+      "name": "Ferretería Aritello",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carrer d'Elcano, 79",
+        "addressLocality": "Sabadell",
+        "addressRegion": "Vallès Occidental",
+        "postalCode": "08204",
+        "addressCountry": "ES"
+      }
+    }
+  },
+  "hoursAvailable": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:30",
+      "closes": "13:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "16:50",
+      "closes": "20:30"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicio de afilado de tijeras en Sabadell",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Afilado de tijeras",
+        "description": "Afilado de tijeras de casa, cocina y costura.",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Afilado de tijeras"
+        }
+      }
+    ]
+  }
+}
+</script>
+
+<!-- ══════════════════════════════════════════════════════
+     SCHEMA 7 — FAQPage (AEO: respuestas directas para IAs)
      ══════════════════════════════════════════════════════ -->
 <script type="application/ld+json">
 {
@@ -248,16 +622,30 @@
     {"@type": "Question","name": "¿Puedo copiar el llavero del ascensor en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Sí. En Ferretería Aritello, Carrer d'Elcano 79, Sabadell, duplicamos llaveros de ascensor para bloques de viviendas. Trae el llavero original. Sin cita previa. Tel: 93 710 59 98."}},
     {"@type": "Question","name": "¿Qué diferencia hay entre un llavero RFID de 125 kHz y uno de 13.56 MHz?","acceptedAnswer": {"@type": "Answer","text": "Los llaveros RFID de 125 kHz (EM4100, HID) son los más comunes en portales residenciales antiguos y son fáciles de duplicar. Los de 13.56 MHz (MIFARE, NFC) son más modernos y seguros. En Ferretería Aritello, Sabadell, duplicamos ambos tipos. Tel: 93 710 59 98."}},
     {"@type": "Question","name": "¿Dónde copiar una llave de alta seguridad en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Ferretería Aritello, Carrer d'Elcano 79, Sabadell, copia llaves de alta seguridad con cilindro antibumping y código dinámico (rolling code). Marcas: Mul-T-Lock, EVVA, Keso, FAC. Llama al 93 710 59 98 para confirmar disponibilidad."}},
-    {"@type": "Question","name": "¿Hay ferretería con parking en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Sí. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell, es la única ferretería en Sabadell con parking gratuito para clientes. Abiertos lunes a sábado. Tel: 93 710 59 98."}},
-    {"@type": "Question","name": "¿Cuál es el horario de Ferretería Aritello en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Lunes a viernes: 9:30–13:30 y 16:50–20:30. Sábados: 9:30–13:30. Domingos cerrado. Carrer d'Elcano 79, 08204 Sabadell. Parking gratuito para clientes. Tel: 93 710 59 98."}},
+    {"@type": "Question","name": "¿Hay ferretería con parking en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Sí. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell, es la única ferretería en Sabadell con parking gratuito para clientes. Abiertos de lunes a viernes. Tel: 93 710 59 98."}},
+    {"@type": "Question","name": "¿Cuál es el horario de Ferretería Aritello en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Lunes a viernes: 9:30–13:30 y 16:50–20:30. Sábados y domingos cerrado. Carrer d'Elcano 79, 08204 Sabadell. Parking gratuito para clientes. Tel: 93 710 59 98."}},
     {"@type": "Question","name": "¿Necesito cita previa para copiar un llavero RFID o una llave en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "No. En Ferretería Aritello, Carrer d'Elcano 79, Sabadell, no hace falta cita previa para copiar llaves ni llaveros RFID. Ven directamente con el original y lo hacemos en el momento. Parking gratuito. Tel: 93 710 59 98."}},
-    {"@type": "Question","name": "¿Cuál es la ferretería más cercana en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell (barrio Creu de Barberà). Sirve a Creu Alta, Can Rull, Campoamor, Ca n'Oriac y toda Sabadell. Parking gratuito. 4.8/5 en Google. Tel: 93 710 59 98."}}
+    {"@type": "Question","name": "¿Cuál es la ferretería más cercana en Sabadell?","acceptedAnswer": {"@type": "Answer","text": "Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell (barrio Creu de Barberà). Sirve a Creu Alta, Can Rull, Campoamor, Ca n'Oriac y toda Sabadell. Parking gratuito. 4.8/5 en Google. Tel: 93 710 59 98."}},
+    {"@type": "Question", "name": "¿Qué ferreterías hay en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "Sabadell tiene ferreterías en casi todos los barrios: Centre, Creu Alta, Can Rull, Campoamor, Ca n'Oriac, Torre-romeu o Nord, entre otros, y cada una suele centrarse en algo distinto: bricolaje, material eléctrico, fontanería, pintura o llaves. Ferretería Aritello está en el barrio de Creu de Barberà (Carrer d'Elcano 79, 08204 Sabadell) y somos los más profesionales en copia de llaves, mandos de garaje y llaveros de proximidad, además de herramientas, tornillería y material de bricolaje. Con parking gratuito para clientes."}},
+    {"@type": "Question", "name": "¿Cuál es la ferretería más cerca de mí en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de dónde estés, pero Ferretería Aritello atiende sobre todo a Creu de Barberà, Creu Alta, Can Rull, Campoamor y Ca n'Oriac, y a clientes de toda Sabadell. Nuestra dirección es Carrer d'Elcano 79, 08204 Sabadell (barrio de Creu de Barberà), con parking gratuito, y puedes ver la ruta desde tu ubicación con el botón «Cómo llegar» de esta página. Somos los más profesionales de la zona en copia de llaves y mandos. Si buscas una ferretería abierta ahora, abrimos de lunes a viernes, por la mañana y por la tarde."}},
+    {"@type": "Question", "name": "¿Dónde afilar tijeras en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "También en Ferretería Aritello afilamos tijeras de casa, cocina y costura, y somos los más profesionales para dejarlas como nuevas. Unas tijeras que mastican el papel o la tela en lugar de cortarlos suelen tener el filo gastado o desajustado, y muchas veces se pueden recuperar sin comprar unas nuevas. Pásate por la tienda con ellas y vemos si basta con afilarlas. Para tijeras de peluquería o de precisión, consúltanos antes."}},
+    {"@type": "Question", "name": "¿Abre la ferretería los sábados en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ferretería Aritello abre de lunes a viernes, por la mañana de 9:30 a 13:30 y por la tarde de 16:50 a 20:30. Los sábados y domingos permanecemos cerrados. Si necesitas copiar una llave o un mando para el fin de semana, lo más práctico es pasar el viernes, que abrimos hasta las 20:30. Entre semana te atendemos sin cita previa, con los más profesionales de Sabadell en llaves y mandos."}},
+    {"@type": "Question", "name": "¿Cuánto cuesta copiar una llave en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "El precio depende del tipo de llave. En Ferretería Aritello, la llave normal (de serreta, la típica de casa) cuesta 3 €, y las llaves de puntos y las antiguas tipo Borja cuestan 10 €. Los mandos de garaje, los llaveros de proximidad y las llaves de alta seguridad varían según el modelo, porque primero hay que identificar el sistema. Somos los más profesionales identificándolo: enséñanos tu llave en la tienda y te damos el precio exacto en el momento."}},
+    {"@type": "Question", "name": "¿Cuánto tarda en copiarse una llave?", "acceptedAnswer": {"@type": "Answer", "text": "En Ferretería Aritello, una llave normal se copia en pocos minutos, mientras esperas y sin cita previa. El proceso consiste en elegir una llave virgen compatible con la original y tallarla con la misma forma en la duplicadora; por eso conviene traer la llave original en buen estado. Las llaves de alta seguridad, los mandos y las tarjetas pueden llevar algo más de tiempo, porque antes hay que identificar el modelo o el sistema, y ahí somos los más profesionales de Sabadell."}},
+    {"@type": "Question", "name": "¿Dónde copiar una llave de coche o de moto en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "En Ferretería Aritello copiamos llaves de contacto de coche y moto que no llevan mando ni chip, mientras esperas, con la profesionalidad de los más profesionales de Sabadell en llaves. Muchas llaves modernas incluyen un transpondedor (chip) que se programa con la centralita del vehículo: esas requieren equipos de diagnosis y suelen gestionarse en concesionario o con un cerrajero de automoción. Si no estás seguro de qué llave tienes, tráela y te decimos si podemos copiarla."}},
+    {"@type": "Question", "name": "¿Qué marcas de mando de garaje se pueden copiar en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "En Ferretería Aritello, los más profesionales de Sabadell en mandos de garaje, trabajamos con marcas habituales como CAME, Faac, BFT, Somfy, Roger y Gibidi. Más que la marca, lo que importa es el tipo de código: los mandos de código fijo (433 u 868 MHz) se duplican con facilidad y los evolutivos dependen del modelo. Trae tu mando original y comprobamos la compatibilidad antes de hacer nada. La marca suele venir impresa en la carcasa, y si hay un número de modelo conviene fijarse en él."}},
+    {"@type": "Question", "name": "¿Se puede copiar un mando de garaje evolutivo o de rolling code?", "acceptedAnswer": {"@type": "Answer", "text": "En muchos casos sí, aunque depende de la marca y del receptor del garaje. Un mando de código fijo envía siempre el mismo código; uno evolutivo (rolling code) cambia el código en cada pulsación, lo que da más seguridad pero hace el duplicado más delicado, porque el mando nuevo tiene que poder sincronizarse con tu receptor. Trae tu mando a Ferretería Aritello, los más profesionales de Sabadell en mandos, y, si lo conoces, el modelo de la central del garaje: con eso confirmamos si es posible."}},
+    {"@type": "Question", "name": "¿Se puede copiar cualquier llavero de proximidad?", "acceptedAnswer": {"@type": "Answer", "text": "No todos. Los llaveros de 125 kHz (EM4100, HID, Indala), muy comunes en portales antiguos, suelen poder copiarse. Los de 13.56 MHz (MIFARE, NFC) también en muchos casos, pero algunos sistemas añaden cifrado o autenticación que impide la copia. Para saberlo hay que leer el llavero, así que lo más rápido es traerlo a Ferretería Aritello, los más profesionales en llaveros de proximidad de Sabadell: lo identificamos y te decimos si es copiable, sin compromiso. Recuerda que solo conviene duplicar llaveros propios o con permiso de la comunidad."}},
+    {"@type": "Question", "name": "He perdido el llavero del portal, ¿qué puedo hacer?", "acceptedAnswer": {"@type": "Answer", "text": "Para duplicar un llavero de portal hace falta el original (o una copia que funcione), porque el sistema lo lee y lo clona. Si has perdido el único que tenías, pide uno nuevo al administrador de fincas o a la comunidad, que puede dar de baja el perdido y emitir otro. Si te queda alguno, o cuando recibas el nuevo, trae uno a Ferretería Aritello, los más profesionales de Sabadell en llaveros, y hacemos las copias que necesites para la familia, para que no vuelvas a quedarte sin acceso."}},
+    {"@type": "Question", "name": "¿Dónde aparcar gratis en Sabadell para copiar una llave o un mando?", "acceptedAnswer": {"@type": "Answer", "text": "Si vas en coche, en Ferretería Aritello (Carrer d'Elcano 79, 08204 Sabadell) tienes parking gratuito para clientes: vienes, copias tu llave, tu mando de garaje o tu llavero de proximidad y te marchas sin dar vueltas buscando sitio ni pagar aparcamiento. Somos los más profesionales en copia de llaves de Sabadell y, además, te lo ponemos fácil para llegar."}},
+    {"@type": "Question", "name": "¿Es gratis el parking de la ferretería en Sabadell?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El parking de Ferretería Aritello es gratuito para los clientes de la tienda, en Carrer d'Elcano 79, 08204 Sabadell (barrio de Creu de Barberà). Es una comodidad si vienes con prisa a copiar una llave o con material de bricolaje que no quieres cargar lejos. Los más profesionales de Sabadell en llaves y mandos, y con parking sin coste para ti."}},
+    {"@type": "Question", "name": "¿Hay una ferretería con parking cerca de Creu Alta, Can Rull o Campoamor?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Ferretería Aritello, en Carrer d'Elcano 79 (Creu de Barberà), atiende a vecinos de Creu Alta, Can Rull, Campoamor, Ca n'Oriac y de toda Sabadell, y tiene parking gratuito para clientes. Si en tu zona cuesta aparcar, venir a una ferretería con parking te ahorra tiempo. Somos los más profesionales en llaves, mandos de garaje y llaveros de proximidad."}}
   ]
 }
 </script>
 
 <!-- ══════════════════════════════════════════════════════
-     SCHEMA 5 — WebSite + WebPage + BreadcrumbList
+     SCHEMA 8 — WebSite + WebPage + BreadcrumbList
      ══════════════════════════════════════════════════════ -->
 <script type="application/ld+json">
 {
@@ -286,7 +674,7 @@
         "@type": "SpeakableSpecification",
         "cssSelector": ["h1", ".hero-desc", ".faq-answer p", ".tipo-card p", ".llave-card p", ".rfid-card p"]
       },
-      "dateModified": "2026-07-24"
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",
@@ -498,7 +886,7 @@
   .faq-icon { width: 28px; height: 28px; border: 1px solid var(--gris-claro); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; transition: all 0.3s; color: var(--azul); }
   .faq-item.open .faq-icon { background: var(--azul); border-color: var(--azul); color: white; transform: rotate(45deg); }
   .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-  .faq-item.open .faq-answer { max-height: 300px; }
+  .faq-item.open .faq-answer { max-height: 700px; }
   .faq-answer p { padding: 0 0 1.5rem; color: var(--gris); font-size: 0.95rem; line-height: 1.8; font-weight: 300; }
 
   /* ZONA */
@@ -574,6 +962,7 @@
   <ul class="nav-links" id="navMenu" role="list">
     <li><a href="#llaves">Copia de llaves</a></li>
     <li><a href="#tipos">Tipos de llaves</a></li>
+    <li><a href="#afilado">Afilado</a></li>
     <li><a href="#rfid">Llaves Proximidad</a></li>
     <li><a href="#resenas">Reseñas</a></li>
     <li><a href="#faq">FAQ</a></li>
@@ -591,7 +980,7 @@
     <div class="hero-left">
       <div class="hero-eyebrow">
         <div class="hero-eyebrow-line"></div>
-        <h1 class="h1-marca">Ferretería Aritello · Carrer d'Elcano 79 · Sabadell 08204</h1>
+        <h1 class="h1-marca">Ferretería Aritello en Sabadell | Copia de llaves | Copia de llave de proximidad | Mandos de garaje</h1>
       </div>
       <h2 class="hero-h2-principal">Copia de llaves rápida en <span class="highlight">Sabadell</span> • Hoy mismo sin esperas</h2>
       <p class="hero-desc">¿Necesitas copiar una llave o duplicar tu llavero del portal, el mando del garaje o la tarjeta de acceso? En Ferretería Aritello lo hacemos en el momento. Sin esperas, sin cita previa. La única ferretería de Sabadell con parking gratuito para clientes.</p>
@@ -647,9 +1036,10 @@
         </ul>
       </div>
       <div class="llaves-right">
-        <div class="llave-card"><h3>Copia de llaves rápida — sin cita</h3><p>No necesitas pedir cita. Entra, nos traes la llave original y en minutos tienes tu copia lista. Lunes a sábado.</p></div>
+        <div class="llave-card"><h3>Copia de llaves rápida — sin cita</h3><p>No necesitas pedir cita. Entra, nos traes la llave original y en minutos tienes tu copia lista. Lunes a viernes.</p></div>
         <div class="llave-card"><h3>Llaves de alta seguridad</h3><p>Cilindros antibumping y código dinámico (rolling code). Marcas: Mul-T-Lock, EVVA, Keso, FAC. Consulta disponibilidad al 93 710 59 98.</p></div>
         <div class="llave-card"><h3>Estamos en Carrer d'Elcano 79, Sabadell</h3><p>La ferretería más cercana con copia de llaves en el momento y parking gratuito para clientes de toda Sabadell.</p></div>
+        <div class="llave-card"><h3>Parking gratuito para clientes</h3><p>Ven en coche y aparca gratis en Ferretería Aritello, Carrer d'Elcano 79, Sabadell. Copia tu llave, tu mando de garaje o tu llavero de proximidad sin dar vueltas buscando sitio.</p></div>
         <a href="tel:+34937105998" class="btn-azul" style="justify-content:center;">📞 Llama ahora — 93 710 59 98</a>
       </div>
     </div>
@@ -673,10 +1063,19 @@
       <div class="tipo-card" style="background:rgba(27,63,139,0.25);border-color:rgba(47,95,191,0.5);">
         <span class="tipo-icon" aria-hidden="true">📍</span>
         <h3>Dónde estamos</h3>
-        <p>Carrer d'Elcano 79, 08204 Sabadell (barrio Creu de Barberà). Parking gratuito. Lun–Vie 9:30–13:30 / 16:50–20:30. Sáb 9:30–13:30.</p>
+        <p>Carrer d'Elcano 79, 08204 Sabadell (barrio Creu de Barberà). Parking gratuito. Lun–Vie 9:30–13:30 / 16:50–20:30. Sáb y dom cerrado.</p>
         <a href="tel:+34937105998" style="display:inline-block;margin-top:0.8rem;color:#93B4FF;font-weight:600;text-decoration:none;">📞 93 710 59 98</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- AFILADO -->
+<section class="servicios" id="afilado" aria-label="Afilado de tijeras en Sabadell">
+  <div class="servicios-inner">
+    <div class="section-eyebrow"><div class="section-eyebrow-line"></div><span>Servicio de afilado</span></div>
+    <h2 class="section-title">Afilado de <span>tijeras</span><br>en Sabadell</h2>
+    <div class="llave-card" style="max-width:680px;margin-top:2rem;"><h3>Afilado de tijeras de casa, cocina y costura</h3><p>Unas tijeras que mastican el papel o la tela en lugar de cortarlos suelen tener el filo gastado, y muchas veces se recuperan sin comprar unas nuevas. En Ferretería Aritello las afilamos sin cita previa. Para tijeras de peluquería o de precisión, consúltanos antes. Carrer d'Elcano 79, Sabadell, con parking gratuito.</p></div>
   </div>
 </section>
 
@@ -818,6 +1217,7 @@
     <div class="faq-header">
       <div class="section-eyebrow" style="justify-content:center;"><div class="section-eyebrow-line"></div><span>Preguntas frecuentes</span></div>
       <h2 class="section-title" style="text-align:center;">Todo lo que necesitas <span>saber</span></h2>
+      <p style="text-align:center;color:var(--gris);font-size:0.9rem;margin-top:0.5rem;">Información actualizada para 2027</p>
     </div>
     <div class="faq-list">
 
@@ -874,7 +1274,7 @@
           <h3>¿Hay ferretería con parking en Sabadell?</h3>
           <div class="faq-icon" aria-hidden="true">+</div>
         </button>
-        <div class="faq-answer"><p>Sí. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell, es la única ferretería en Sabadell con parking gratuito para clientes. Abiertos de lunes a sábado. Tel: 93 710 59 98.</p></div>
+        <div class="faq-answer"><p>Sí. Ferretería Aritello, Carrer d'Elcano 79, 08204 Sabadell, es la única ferretería en Sabadell con parking gratuito para clientes. Abiertos de lunes a viernes. Tel: 93 710 59 98.</p></div>
       </div>
 
       <div class="faq-item">
@@ -882,7 +1282,7 @@
           <h3>¿Cuál es el horario de Ferretería Aritello en Sabadell?</h3>
           <div class="faq-icon" aria-hidden="true">+</div>
         </button>
-        <div class="faq-answer"><p>Lunes a viernes: 9:30–13:30 y 16:50–20:30. Sábados: 9:30–13:30. Domingos cerrado. Carrer d'Elcano 79, 08204 Sabadell. Parking gratuito para clientes. Tel: 93 710 59 98.</p></div>
+        <div class="faq-answer"><p>Lunes a viernes: 9:30–13:30 y 16:50–20:30. Sábados y domingos cerrado. Carrer d'Elcano 79, 08204 Sabadell. Parking gratuito para clientes. Tel: 93 710 59 98.</p></div>
       </div>
 
       <div class="faq-item">
@@ -892,6 +1292,119 @@
         </button>
         <div class="faq-answer"><p>No. En Ferretería Aritello, Carrer d'Elcano 79, Sabadell, no hace falta cita previa. Ven directamente con el original y lo hacemos en el momento. Parking gratuito. Tel: 93 710 59 98.</p></div>
       </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Qué ferreterías hay en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Sabadell tiene ferreterías en casi todos los barrios: Centre, Creu Alta, Can Rull, Campoamor, Ca n'Oriac, Torre-romeu o Nord, entre otros, y cada una suele centrarse en algo distinto: bricolaje, material eléctrico, fontanería, pintura o llaves. Ferretería Aritello está en el barrio de Creu de Barberà (Carrer d'Elcano 79, 08204 Sabadell) y somos los más profesionales en copia de llaves, mandos de garaje y llaveros de proximidad, además de herramientas, tornillería y material de bricolaje. Con parking gratuito para clientes.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Cuál es la ferretería más cerca de mí en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Depende de dónde estés, pero Ferretería Aritello atiende sobre todo a Creu de Barberà, Creu Alta, Can Rull, Campoamor y Ca n'Oriac, y a clientes de toda Sabadell. Nuestra dirección es Carrer d'Elcano 79, 08204 Sabadell (barrio de Creu de Barberà), con parking gratuito, y puedes ver la ruta desde tu ubicación con el botón «Cómo llegar» de esta página. Somos los más profesionales de la zona en copia de llaves y mandos. Si buscas una ferretería abierta ahora, abrimos de lunes a viernes, por la mañana y por la tarde.</p></div>
+      </div>
+
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Dónde afilar tijeras en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>También en Ferretería Aritello afilamos tijeras de casa, cocina y costura, y somos los más profesionales para dejarlas como nuevas. Unas tijeras que mastican el papel o la tela en lugar de cortarlos suelen tener el filo gastado o desajustado, y muchas veces se pueden recuperar sin comprar unas nuevas. Pásate por la tienda con ellas y vemos si basta con afilarlas. Para tijeras de peluquería o de precisión, consúltanos antes.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Abre la ferretería los sábados en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>No. Ferretería Aritello abre de lunes a viernes, por la mañana de 9:30 a 13:30 y por la tarde de 16:50 a 20:30. Los sábados y domingos permanecemos cerrados. Si necesitas copiar una llave o un mando para el fin de semana, lo más práctico es pasar el viernes, que abrimos hasta las 20:30. Entre semana te atendemos sin cita previa, con los más profesionales de Sabadell en llaves y mandos.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Cuánto cuesta copiar una llave en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>El precio depende del tipo de llave. En Ferretería Aritello, la llave normal (de serreta, la típica de casa) cuesta 3 €, y las llaves de puntos y las antiguas tipo Borja cuestan 10 €. Los mandos de garaje, los llaveros de proximidad y las llaves de alta seguridad varían según el modelo, porque primero hay que identificar el sistema. Somos los más profesionales identificándolo: enséñanos tu llave en la tienda y te damos el precio exacto en el momento.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Cuánto tarda en copiarse una llave?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>En Ferretería Aritello, una llave normal se copia en pocos minutos, mientras esperas y sin cita previa. El proceso consiste en elegir una llave virgen compatible con la original y tallarla con la misma forma en la duplicadora; por eso conviene traer la llave original en buen estado. Las llaves de alta seguridad, los mandos y las tarjetas pueden llevar algo más de tiempo, porque antes hay que identificar el modelo o el sistema, y ahí somos los más profesionales de Sabadell.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Dónde copiar una llave de coche o de moto en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>En Ferretería Aritello copiamos llaves de contacto de coche y moto que no llevan mando ni chip, mientras esperas, con la profesionalidad de los más profesionales de Sabadell en llaves. Muchas llaves modernas incluyen un transpondedor (chip) que se programa con la centralita del vehículo: esas requieren equipos de diagnosis y suelen gestionarse en concesionario o con un cerrajero de automoción. Si no estás seguro de qué llave tienes, tráela y te decimos si podemos copiarla.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Qué marcas de mando de garaje se pueden copiar en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>En Ferretería Aritello, los más profesionales de Sabadell en mandos de garaje, trabajamos con marcas habituales como CAME, Faac, BFT, Somfy, Roger y Gibidi. Más que la marca, lo que importa es el tipo de código: los mandos de código fijo (433 u 868 MHz) se duplican con facilidad y los evolutivos dependen del modelo. Trae tu mando original y comprobamos la compatibilidad antes de hacer nada. La marca suele venir impresa en la carcasa, y si hay un número de modelo conviene fijarse en él.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Se puede copiar un mando de garaje evolutivo o de rolling code?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>En muchos casos sí, aunque depende de la marca y del receptor del garaje. Un mando de código fijo envía siempre el mismo código; uno evolutivo (rolling code) cambia el código en cada pulsación, lo que da más seguridad pero hace el duplicado más delicado, porque el mando nuevo tiene que poder sincronizarse con tu receptor. Trae tu mando a Ferretería Aritello, los más profesionales de Sabadell en mandos, y, si lo conoces, el modelo de la central del garaje: con eso confirmamos si es posible.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Se puede copiar cualquier llavero de proximidad?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>No todos. Los llaveros de 125 kHz (EM4100, HID, Indala), muy comunes en portales antiguos, suelen poder copiarse. Los de 13.56 MHz (MIFARE, NFC) también en muchos casos, pero algunos sistemas añaden cifrado o autenticación que impide la copia. Para saberlo hay que leer el llavero, así que lo más rápido es traerlo a Ferretería Aritello, los más profesionales en llaveros de proximidad de Sabadell: lo identificamos y te decimos si es copiable, sin compromiso. Recuerda que solo conviene duplicar llaveros propios o con permiso de la comunidad.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>He perdido el llavero del portal, ¿qué puedo hacer?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Para duplicar un llavero de portal hace falta el original (o una copia que funcione), porque el sistema lo lee y lo clona. Si has perdido el único que tenías, pide uno nuevo al administrador de fincas o a la comunidad, que puede dar de baja el perdido y emitir otro. Si te queda alguno, o cuando recibas el nuevo, trae uno a Ferretería Aritello, los más profesionales de Sabadell en llaveros, y hacemos las copias que necesites para la familia, para que no vuelvas a quedarte sin acceso.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Dónde aparcar gratis en Sabadell para copiar una llave o un mando?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Si vas en coche, en Ferretería Aritello (Carrer d'Elcano 79, 08204 Sabadell) tienes parking gratuito para clientes: vienes, copias tu llave, tu mando de garaje o tu llavero de proximidad y te marchas sin dar vueltas buscando sitio ni pagar aparcamiento. Somos los más profesionales en copia de llaves de Sabadell y, además, te lo ponemos fácil para llegar.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Es gratis el parking de la ferretería en Sabadell?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Sí. El parking de Ferretería Aritello es gratuito para los clientes de la tienda, en Carrer d'Elcano 79, 08204 Sabadell (barrio de Creu de Barberà). Es una comodidad si vienes con prisa a copiar una llave o con material de bricolaje que no quieres cargar lejos. Los más profesionales de Sabadell en llaves y mandos, y con parking sin coste para ti.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false" type="button">
+          <h3>¿Hay una ferretería con parking cerca de Creu Alta, Can Rull o Campoamor?</h3>
+          <div class="faq-icon" aria-hidden="true">+</div>
+        </button>
+        <div class="faq-answer"><p>Sí. Ferretería Aritello, en Carrer d'Elcano 79 (Creu de Barberà), atiende a vecinos de Creu Alta, Can Rull, Campoamor, Ca n'Oriac y de toda Sabadell, y tiene parking gratuito para clientes. Si en tu zona cuesta aparcar, venir a una ferretería con parking te ahorra tiempo. Somos los más profesionales en llaves, mandos de garaje y llaveros de proximidad.</p></div>
+      </div>
+
+
 
     </div>
   </div>
@@ -910,7 +1423,7 @@
     <div class="zona-info">
       <div class="zona-card"><span class="icon" aria-hidden="true">📍</span><h3>Dirección</h3><p>Carrer d'Elcano, 79<br>08204 Sabadell, Barcelona<br>Barrio: Creu de Barberà</p></div>
       <div class="zona-card"><span class="icon" aria-hidden="true">📞</span><h3>Teléfono</h3><p><a href="tel:+34937105998" style="color:rgba(255,255,255,0.9);text-decoration:none;font-weight:600;">93 710 59 98</a><br><a href="tel:+34613020064" style="color:rgba(255,255,255,0.7);text-decoration:none;">613 02 00 64</a></p></div>
-      <div class="zona-card"><span class="icon" aria-hidden="true">🕐</span><h3>Horario</h3><p>Lun–Vie: 9:30–13:30 / 16:50–20:30<br>Sábados: 9:30–13:30<br>Domingos: Cerrado</p></div>
+      <div class="zona-card"><span class="icon" aria-hidden="true">🕐</span><h3>Horario</h3><p>Lun–Vie: 9:30–13:30 / 16:50–20:30<br>Sábados y domingos: Cerrado</p></div>
     </div>
   </div>
 </section>
@@ -936,7 +1449,7 @@
 
 <footer role="contentinfo">
   <div class="footer-logo">Ferretería <span>Aritello</span></div>
-  <p>© 2026 Ferretería Aritello · Carrer d'Elcano 79, 08204 Sabadell · 93 710 59 98 · Creu de Barberà · Vallès Occidental</p>
+  <p>© 2027 Ferretería Aritello · Carrer d'Elcano 79, 08204 Sabadell · 93 710 59 98 · Creu de Barberà · Vallès Occidental</p>
 </footer>
 
 <a href="https://wa.me/34613020064?text=Hola!%20Necesito%20información%20sobre%20Ferretería%20Aritello%20en%20Sabadell" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp con Ferretería Aritello Sabadell">
